@@ -18,7 +18,7 @@ export default function Skills() {
           <p className="text-mono text-primary-500 text-sm mb-2 font-semibold">// technical skills</p>
           <h2 className="section-title">My Skill Set</h2>
           <p className="section-subtitle max-w-xl mx-auto">
-            Technologies and tools I've worked with across web development, machine learning, embedded systems, and computer science fundamentals.
+            Technologies and tools I've worked with across full-stack web, Explainable AI, Java fintech, Big Data, and Linux systems.
           </p>
         </div>
 
@@ -82,11 +82,11 @@ export default function Skills() {
         {/* Bottom Summary Bar */}
         <div className="mt-10 glass rounded-2xl p-5 flex flex-wrap justify-center gap-8">
           {[
-            { label: 'Languages', value: '4', icon: '🔤' },
-            { label: 'Frameworks & Libraries', value: '6+', icon: '📦' },
-            { label: 'Databases', value: '2', icon: '🗄️' },
-            { label: 'Tools', value: '6+', icon: '🛠️' },
-            { label: 'Core CS Topics', value: '6', icon: '⚙️' },
+            { label: 'Languages', value: '5', icon: '🔤' },
+            { label: 'Frameworks & ML', value: '12+', icon: '📦' },
+            { label: 'Big Data Tools', value: '6+', icon: '📊' },
+            { label: 'Databases', value: '3+', icon: '🗄️' },
+            { label: 'Platforms & Tools', value: '7', icon: '🛠️' },
           ].map(stat => (
             <div key={stat.label} className="text-center">
               <div className="text-2xl mb-1">{stat.icon}</div>

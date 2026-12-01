@@ -3,21 +3,22 @@ import { ArrowDown, Github, Linkedin, Mail, FileText, MapPin, Zap, ChevronRight 
 import { personal } from '../data/portfolioData';
 
 const techBadges = [
-  "React.js", "Python", "C++", "JavaScript", "OpenCV",
-  "MySQL", "MongoDB", "Arduino", "CNN", "Git",
-  "REST APIs", "Linux", "NumPy", "HTML5", "CSS3",
-  "React.js", "Python", "C++", "JavaScript", "OpenCV",
-  "MySQL", "MongoDB", "Arduino", "CNN", "Git",
-  "REST APIs", "Linux", "NumPy", "HTML5", "CSS3",
+  "Python", "Java", "C", "C++", "React.js",
+  "PyTorch", "Spring Boot", "Apache Spark", "Kafka", "HBase",
+  "PostgreSQL", "MongoDB", "OpenCV", "JavaFX", "Linux", "Docker",
+  "Python", "Java", "C", "C++", "React.js",
+  "PyTorch", "Spring Boot", "Apache Spark", "Kafka", "HBase",
+  "PostgreSQL", "MongoDB", "OpenCV", "JavaFX", "Linux", "Docker",
 ];
 
-export default function Hero() {
+export default function Hero({ onViewResume }) {
   const [displayed, setDisplayed] = useState('');
   const titles = [
     "Full-Stack Web Developer",
-    "Exploring & Building with Machine Learning",
-    "Worked on Embedded Systems Projects",
-    "Problem Solver & State Level Athlete",
+    "Explainable AI & Deep Learning Builder",
+    "Java & Spring Boot Backend Developer",
+    "Big Data Analytics & Systems Engineer",
+    "State-Level High Jump Athlete",
   ];
   const [titleIdx, setTitleIdx] = useState(0);
   const [charIdx, setCharIdx] = useState(0);
@@ -92,9 +93,9 @@ export default function Hero() {
 
             {/* Description */}
             <p className="text-slate-400 text-base sm:text-lg leading-relaxed mb-8 max-w-xl">
-              M.Sc. Software Systems student at{' '}
+              Integrated M.Sc. Software Systems student at{' '}
               <span className="text-primary-400 font-semibold">PSG College of Technology</span>
-              , Coimbatore. I build intelligent web apps, ML computer vision pipelines, and embedded IoT solutions — one commit at a time.
+              , Coimbatore. Building full-stack web apps, Explainable AI diagnostics, Java fintech tools, and scalable Big Data platforms.
             </p>
 
             {/* Location */}
@@ -109,7 +110,10 @@ export default function Hero() {
                 <Zap size={15} />
                 View Projects
               </button>
-              <button onClick={() => document.getElementById('resume')?.scrollIntoView({ behavior: 'smooth' })} className="btn-secondary">
+              <button
+                onClick={onViewResume || (() => document.getElementById('resume')?.scrollIntoView({ behavior: 'smooth' }))}
+                className="btn-secondary"
+              >
                 <FileText size={15} />
                 View Resume
               </button>
@@ -183,8 +187,8 @@ export default function Hero() {
                 {/* Mini Stats */}
                 <div className="grid grid-cols-3 gap-2 mb-4">
                   {[
-                    { label: 'Projects', value: '5+' },
-                    { label: 'Tech Stack', value: '15+' },
+                    { label: 'Projects', value: '6+' },
+                    { label: 'Tech Stack', value: '20+' },
                     { label: 'Year', value: '3rd' },
                   ].map(stat => (
                     <div key={stat.label} className="text-center py-2 px-1 rounded-lg bg-white/3 border border-white/5">
@@ -196,7 +200,7 @@ export default function Hero() {
 
                 {/* Tech Tags */}
                 <div className="flex flex-wrap gap-1.5 justify-center">
-                  {['React', 'Python', 'C++', 'ML', 'Arduino'].map(t => (
+                  {['Python', 'Java', 'React', 'PyTorch', 'Spark'].map(t => (
                     <span key={t} className="tag text-xs">{t}</span>
                   ))}
                 </div>

@@ -21,7 +21,7 @@ export default function Achievements() {
           <p className="text-mono text-primary-500 text-sm mb-2 font-semibold">// achievements</p>
           <h2 className="section-title">Honours & Recognition</h2>
           <p className="section-subtitle max-w-xl mx-auto">
-            Milestones in sports, academics, competitive programming, and technical leadership.
+            Milestones across state-level athletics, collegiate sports, academics, and technical engineering.
           </p>
         </div>
 
@@ -65,10 +65,10 @@ export default function Achievements() {
         <div className="mt-12 glass rounded-2xl p-6">
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 text-center">
             {[
-              { label: 'Projects Completed', value: '5+', icon: '🚀' },
-              { label: 'Technologies Mastered', value: '15+', icon: '⚙️' },
-              { label: 'Athletics Events', value: 'District', icon: '🏅' },
-              { label: 'Coding Platforms', value: '2+', icon: '💡' },
+              { label: 'Projects Completed', value: '6+', icon: '🚀' },
+              { label: 'Technologies Used', value: '20+', icon: '⚙️' },
+              { label: 'Athletics Level', value: 'State', icon: '🏅' },
+              { label: 'Hindi Examinations', value: '8', icon: '📜' },
             ].map(stat => (
               <div key={stat.label}>
                 <div className="text-3xl mb-2">{stat.icon}</div>

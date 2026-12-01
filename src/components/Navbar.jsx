@@ -13,7 +13,7 @@ const navLinks = [
   { href: '#contact', label: 'Contact' },
 ];
 
-export default function Navbar() {
+export default function Navbar({ onViewResume }) {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [activeSection, setActiveSection] = useState('');
@@ -95,10 +95,10 @@ export default function Navbar() {
               <Linkedin size={18} />
             </a>
             <button
-              onClick={() => { document.getElementById('resume')?.scrollIntoView({ behavior: 'smooth' }); }}
+              onClick={onViewResume || (() => { document.getElementById('resume')?.scrollIntoView({ behavior: 'smooth' }); })}
               className="btn-primary text-xs px-4 py-2">
               <FileText size={13} />
-              My Resume
+              View Resume
             </button>
           </div>
 
@@ -146,7 +146,14 @@ export default function Navbar() {
                 className="btn-ghost text-sm justify-center">
                 <Linkedin size={15} /> LinkedIn
               </a>
-              <button onClick={() => { setMobileOpen(false); document.getElementById('resume')?.scrollIntoView({ behavior: 'smooth' }); }}
+              <button onClick={() => {
+                setMobileOpen(false);
+                if (onViewResume) {
+                  onViewResume();
+                } else {
+                  document.getElementById('resume')?.scrollIntoView({ behavior: 'smooth' });
+                }
+              }}
                 className="btn-primary text-sm justify-center w-full">
                 <FileText size={15} /> View Resume
               </button>

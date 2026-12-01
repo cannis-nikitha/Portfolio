@@ -14,6 +14,12 @@ import ProjectModal from './components/ProjectModal';
 
 export default function App() {
   const [selectedProject, setSelectedProject] = useState(null);
+  const [showResume, setShowResume] = useState(false);
+
+  const handleViewResume = () => {
+    setShowResume(true);
+    document.getElementById('resume')?.scrollIntoView({ behavior: 'smooth' });
+  };
 
   return (
     <div className="dark min-h-screen">
@@ -21,17 +27,17 @@ export default function App() {
       <div className="noise-bg grid-bg" aria-hidden="true" />
 
       {/* Navigation */}
-      <Navbar />
+      <Navbar onViewResume={handleViewResume} />
 
       {/* Main Content */}
       <main>
-        <Hero />
+        <Hero onViewResume={handleViewResume} />
         <About />
         <Skills />
         <Projects onOpenProject={setSelectedProject} />
         <Timeline />
         <Achievements />
-        <ResumeSection />
+        <ResumeSection isVisible={showResume} onToggleVisible={setShowResume} />
         <GitHubSection />
         <Contact />
       </main>

@@ -1,7 +1,7 @@
 import { Github, Linkedin, Mail, Heart } from 'lucide-react';
 import { personal } from '../data/portfolioData';
 
-const navLinks = ['About', 'Skills', 'Projects', 'Journey', 'Achievements', 'GitHub', 'Contact'];
+const navLinks = ['About', 'Skills', 'Projects', 'Journey', 'Achievements', 'Resume', 'GitHub', 'Contact'];
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -23,7 +23,7 @@ export default function Footer() {
               <span className="font-bold text-white">{personal.name}</span>
             </div>
             <p className="text-slate-500 text-sm leading-relaxed">
-              M.Sc. Software Systems student building intelligent web apps, ML models, and embedded solutions.
+              Integrated M.Sc. Software Systems student building full-stack apps, Explainable AI, Java fintech, and Big Data platforms.
             </p>
           </div>
 

@@ -2,9 +2,9 @@ import { Code2, Target, Cpu } from 'lucide-react';
 import { personal, about, education } from '../data/portfolioData';
 
 const interests = [
-  { icon: <Code2 size={18} />, label: "Full-Stack Development", color: "cyan" },
-  { icon: <Cpu size={18} />, label: "ML & Computer Vision", color: "purple" },
-  { icon: <Target size={18} />, label: "DSA & Competitive Programming", color: "cyan" },
+  { icon: <Code2 size={18} />, label: "Full-Stack & Java Engineering", color: "cyan" },
+  { icon: <Cpu size={18} />, label: "Explainable AI & Computer Vision", color: "purple" },
+  { icon: <Target size={18} />, label: "Big Data & Linux Systems", color: "cyan" },
 ];
 
 export default function About() {
@@ -16,7 +16,7 @@ export default function About() {
           <p className="text-mono text-primary-500 text-sm mb-2 font-semibold">// about me</p>
           <h2 className="section-title">Who I Am</h2>
           <p className="section-subtitle max-w-xl mx-auto">
-            A passionate developer, competitive programmer, and district athlete.
+            An M.Sc. Software Systems student, AI & full-stack builder, and state-level athlete.
           </p>
         </div>
 

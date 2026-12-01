@@ -21,7 +21,7 @@ export default function Projects({ onOpenProject }) {
           <p className="text-mono text-primary-500 text-sm mb-2 font-semibold">// projects</p>
           <h2 className="section-title">What I've Built</h2>
           <p className="section-subtitle max-w-xl mx-auto">
-            A showcase of projects spanning web development, machine learning, algorithms, network security, and embedded systems.
+            A showcase of projects spanning Explainable AI, Java fintech, Big Data analytics, full-stack web, computer vision, and Linux systems.
           </p>
         </div>
 
